@@ -11,4 +11,6 @@ To get started with our projects, please refer to the specific repository for de
 For detailed usage instructions, please refer to the documentation in the specific repository you are interested in.
 
 ## Community
-Join our Discord community: [Xbox Emulation Hub](https://discord.gg/WCmxvvxHqu)
+Join our Discord communities: [Xbox Emulation Hub](https://discord.gg/WCmxvvxHqu)
+                              [Revives Community](https://discord.gg/jABBU4xxmW)
+                              [Emulation Revival](https://discord.gg/u33KmWsHYV)
