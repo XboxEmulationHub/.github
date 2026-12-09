@@ -12,5 +12,5 @@ For detailed usage instructions, please refer to the documentation in the specif
 
 ## Community
 Join our Discord communities: [Xbox Emulation Hub](https://discord.gg/WCmxvvxHqu)
-                              [Revives Community](https://discord.gg/jABBU4xxmW)
-                              [Emulation Revival](https://discord.gg/u33KmWsHYV)
+                              [Xbox Development Hub](https://discord.gg/6JkNvWh8YV)
+                              [Revives Community Server](https://discord.gg/jABBU4xxmW)
